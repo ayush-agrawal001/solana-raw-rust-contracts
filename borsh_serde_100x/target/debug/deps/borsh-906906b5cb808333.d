@@ -1,0 +1,11 @@
+D:\RUST\Solana\borsh_serde_100x\target\debug\deps\libborsh-906906b5cb808333.rmeta: C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\lib.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\mod.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\hint.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\mod.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\helpers.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\error.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\../docs/rustdoc_include/borsh_crate_top_level.md
+
+D:\RUST\Solana\borsh_serde_100x\target\debug\deps\borsh-906906b5cb808333.d: C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\lib.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\mod.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\hint.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\mod.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\helpers.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\error.rs C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\../docs/rustdoc_include/borsh_crate_top_level.md
+
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\lib.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\mod.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\de\hint.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\mod.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\ser\helpers.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\error.rs:
+C:\Users\thebe\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\borsh-1.5.7\src\../docs/rustdoc_include/borsh_crate_top_level.md:

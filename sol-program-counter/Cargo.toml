@@ -1,0 +1,17 @@
+cargo-features = ["edition2024"]
+
+[package]
+name = "sol-program-counter"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+borsh = "1.5.6"
+borsh-derive = "1.5.6"
+solana-program = "1.18.26"
+
+# sudo chown -R $(whoami) /home/bunny/.cargo/
+# cargo build-sbf
