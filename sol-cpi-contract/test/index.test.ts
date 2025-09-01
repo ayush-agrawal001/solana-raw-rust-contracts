@@ -4,7 +4,7 @@ import * as borsh from "borsh"
 
 const adminKey = Keypair.generate();
 const data_account = Keypair.generate();
-const contractKey = new PublicKey("ASLAQ8e9Lzn3KEJrtkMnNdfr1JVujrY4ckYezrXGmNNk");
+const contractKey = new PublicKey("88y1MvBx7u2BD9xbxef9rAvUXZHREBF7tKLbPS8fFF7z");
 
 console.log("adminKey", adminKey.publicKey.toBase58());
 console.log("data", data_account.publicKey.toBase58());
@@ -28,9 +28,18 @@ const counterDataAc_len = borsh.serialize(schema, value).length;
 const svm = new Connection("http://127.0.0.1:8899");
 
 test("Initailizing account", async () => {
-
     const txn_airdrop = await svm.requestAirdrop(adminKey.publicKey, 10 * LAMPORTS_PER_SOL)
-    await svm.confirmTransaction(txn_airdrop);
+    console.log(txn_airdrop)
+    console.log("---------------")
+    const latestBlockHash = await svm.getLatestBlockhash();
+    await svm.confirmTransaction({
+        signature : txn_airdrop,
+        lastValidBlockHeight : latestBlockHash.lastValidBlockHeight,
+        blockhash : latestBlockHash.blockhash
+    });
+    console.log("Airdrop Confirmed ");
+    console.log("---------------")
+
 
     const data = await svm.getAccountInfo(adminKey.publicKey);
     
@@ -97,3 +106,33 @@ test("Intereacting with contract", async () => {
 
 })
 
+test("Calling Proxy program", async () => {
+
+    const latestBlockHash = await svm.getLatestBlockhash();
+    const ixs = new TransactionInstruction({
+        programId : new PublicKey("7jkbKzYMpAv6xQaafvVoaNjZ1dEC1dnKmoPU4eKdM31y"),
+        keys : [
+            {pubkey : data_account.publicKey, isSigner : false, isWritable : true},
+            {pubkey : contractKey, isSigner : false, isWritable : true},
+        ],
+        data : Buffer.from("")
+    })
+
+    const txn = new Transaction();
+    txn.add(ixs);
+    txn.recentBlockhash = latestBlockHash.blockhash;
+    txn.sign(adminKey);
+
+    const hash = await svm.sendRawTransaction(txn.serialize());
+    await svm.confirmTransaction(hash);
+
+    const data_account_data = await svm.getAccountInfo(data_account.publicKey);
+    if (!data_account_data?.data) {
+        throw new Error("Shit")
+    }
+    const count_data_on_chain = borsh.deserialize(schema, data_account_data.data) as CounterAccount;
+
+    console.log(count_data_on_chain.count);
+    expect(count_data_on_chain.count).toBe(16);
+    
+})
